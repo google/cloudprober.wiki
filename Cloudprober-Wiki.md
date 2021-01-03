@@ -1,1 +1,0 @@
-Cloudprober homepage is at [cloudprober.org](http://cloudprober.org). The wiki here hosts only some individual pages. 
